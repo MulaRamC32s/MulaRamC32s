@@ -6,7 +6,7 @@ I am an **AI Engineering Specialist** based in India. I am deeply passionate abo
 - **Generative AI & NLP:** Building sophisticated Natural Language Processing pipelines and leveraging Transformer architectures for text understanding and generation.
 - **Computer Vision:** Designing deep learning models for image processing and visual recognition tasks.
 - **Autonomous AI Agents:** Utilizing frameworks like LangChain to build intelligent, tool-using agents that can automate complex workflows.
-- **End-to-End ML:** From research to deployment, creating robust AI solutions backed by my experience at IBM and other tech firms.
+- **End-to-End ML:** From research to deployment, creating robust AI solutions backed by my experience at IBM and other tech firms. 
 
 ### 🎓 Background
 - **Experience:** Ex-AI Engineer at **IBM**, with prior ML roles at Talent Recruit Software and CODIIS.
@@ -18,5 +18,6 @@ I am an **AI Engineering Specialist** based in India. I am deeply passionate abo
 - **Languages:** Python
 
 ### 📫 Let's Connect
+- **LinkedIn:** [linkedin.com/in/mularam](https://www.linkedin.com/in/mularam/)
 - **Location:** Rajasthan / Bengaluru, India
 - I'm always eager to discuss the latest advancements in Generative AI, LLMs, and Deep Learning!
