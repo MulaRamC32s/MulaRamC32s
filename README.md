@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Mula Ram C 👋🤖
 
-<!--
-**MulaRamC32s/MulaRamC32s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **AI Engineering Specialist** based in India. I am deeply passionate about developing and deploying innovative AI solutions across various domains. I enjoy collaborating with diverse teams of engineers, researchers, and designers to push the boundaries of what's possible with Artificial Intelligence.
 
-Here are some ideas to get you started:
+### 🚀 What I Do
+- **Generative AI & NLP:** Building sophisticated Natural Language Processing pipelines and leveraging Transformer architectures for text understanding and generation.
+- **Computer Vision:** Designing deep learning models for image processing and visual recognition tasks.
+- **Autonomous AI Agents:** Utilizing frameworks like LangChain to build intelligent, tool-using agents that can automate complex workflows.
+- **End-to-End ML:** From research to deployment, creating robust AI solutions backed by my experience at IBM and other tech firms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎓 Background
+- **Experience:** Ex-AI Engineer at **IBM**, with prior ML roles at Talent Recruit Software and CODIIS.
+- **Education:** Dual Degree (BTech & MTech) from **Indian Institute of Technology (IIT), Kharagpur**.
+
+### 🛠️ Tech Stack & Skills
+- **Core AI:** Deep Learning, Natural Language Processing (NLP), Computer Vision, Transformers
+- **Frameworks & Tools:** PyTorch, LangChain, AI Agents
+- **Languages:** Python
+
+### 📫 Let's Connect
+- **Location:** Rajasthan / Bengaluru, India
+- I'm always eager to discuss the latest advancements in Generative AI, LLMs, and Deep Learning!
